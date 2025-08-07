@@ -1,0 +1,25 @@
+@import 'bootstrap/dist/css/bootstrap.min.css';
+@import "bootstrap-icons/font/bootstrap-icons.css";
+
+.nav-link {
+  color: #444;
+  transition: color 0.3s ease, background 0.3s ease;
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+.nav-link:hover {
+  color: #ecb66e !important;
+}
+
+.nav-link.active {
+  color: #ecb66e !important;
+}
+
+.accordion-button.no-arrow::after {
+    display: none;
+}
+
+.accordion-button::after {
+    display: none;
+}
